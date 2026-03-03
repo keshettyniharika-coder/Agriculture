@@ -1,0 +1,7 @@
+{
+  "name": "AgroSmart: AI Crop Advisor",
+  "description": "Intelligent agricultural recommendation system using AI to optimize crop selection based on soil, weather, and farmer preferences.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
